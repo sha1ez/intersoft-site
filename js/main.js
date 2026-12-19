@@ -302,12 +302,28 @@ function initLeadForms() {
         // Игнорируем ограничения приватного режима
       }
 
-      // Готовая точка интеграции для цели Яндекс.Метрики (Модуль 5)
-      if (typeof window.ym === 'function' && window.INTERSOFT_YM_ID) {
-        window.ym(window.INTERSOFT_YM_ID, 'reachGoal', 'form_submit');
-      }
+      // Отправка цели в Яндекс.Метрику (Модуль 5) с надёжным переходом на thanks.html
+      const goToThanks = () => {
+        window.location.href = 'thanks.html';
+      };
 
-      window.location.href = 'thanks.html';
+      const ymId = window.INTERSOFT_YM_ID || 115211390;
+      if (typeof window.ym === 'function') {
+        let redirected = false;
+        const safeRedirect = () => {
+          if (redirected) return;
+          redirected = true;
+          goToThanks();
+        };
+        try {
+          window.ym(ymId, 'reachGoal', 'form_submit', {}, safeRedirect);
+        } catch (err) {
+          safeRedirect();
+        }
+        setTimeout(safeRedirect, 300);
+      } else {
+        goToThanks();
+      }
     });
   });
 }

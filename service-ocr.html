@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1С:Распознавание первичных документов — 250 стр. бесплатно</title>
+  <meta name="description" content="Автоматическая загрузка накладных, актов и УПД со сканов и фото в 1С без ручного ввода. Тест 250 страниц бесплатно от Интерсофт.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ========================================================
+       ЕДИНАЯ ШАПКА САЙТА (логотип IS по центру как на inter-soft.ru)
+       ======================================================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="header-contacts">
+          <a class="header-phone-dot" href="tel:+78612980670" aria-label="Позвонить в Интерсофт">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <div class="header-contacts__info">
+            <a class="header-contacts__tel" href="tel:+78612980670">+7 (861) 298-06-70</a>
+            <a class="header-contacts__mail" href="mailto:info@inter-soft.ru">info@inter-soft.ru</a>
+          </div>
+        </div>
+
+        <a class="header-logo" href="index.html">
+          <img class="header-logo__img" src="img/logo-is.svg" alt="Логотип ООО НПВФ Интерсофт" width="44" height="30">
+          <span class="header-logo__text">
+            <span class="header-logo__name">ИНТЕРСОФТ</span>
+            <span class="header-logo__sub">официальный партнёр 1С с 1995 г.</span>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <a class="btn btn--primary btn--sm" href="contacts.html#lead-form">Консультация</a>
+          <button class="burger-btn" id="burgerBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню навигации">
+            <span>Меню</span>
+            <span class="burger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-nav-bar">
+      <div class="container">
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a class="main-nav__link" href="index.html">Главная</a>
+          <a class="main-nav__link" href="about.html">О компании</a>
+          <a class="main-nav__link is-active" href="services.html">Услуги</a>
+          <a class="main-nav__link" href="cases.html">Кейсы</a>
+          <a class="main-nav__link" href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобильное меню-бургер (< 640px) -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Мобильная навигация">
+    <nav class="mobile-menu__panel" aria-label="Мобильное меню">
+      <a class="mobile-menu__link" href="index.html">Главная</a>
+        <a class="mobile-menu__link" href="about.html">О компании</a>
+        <a class="mobile-menu__link is-active" href="services.html">Услуги</a>
+        <a class="mobile-menu__link" href="cases.html">Кейсы</a>
+        <a class="mobile-menu__link" href="contacts.html">Контакты</a>
+      <div class="mobile-menu__contacts">
+        <a class="header-contacts__tel" href="tel:+78612980670">+7 (861) 298-06-70</a>
+        <a class="header-contacts__mail" href="mailto:info@inter-soft.ru">info@inter-soft.ru</a>
+        <a class="btn btn--primary btn--full" href="contacts.html#lead-form">Получить консультацию</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Основной контент страницы -->
+  <main>
+    <section class="hero">
+      <svg class="hero__splash" viewBox="0 0 580 340" fill="none" aria-hidden="true"><path d="M40 90C140 30 310 10 470 55C530 72 565 110 550 145C535 180 460 190 360 195C240 202 120 220 55 185C10 160 5 115 40 90Z" fill="#0095DA" fill-opacity="0.11"/><path d="M95 190C195 145 360 135 510 175C555 188 575 220 545 250C510 285 385 300 250 285C140 273 50 250 65 215C72 200 82 196 95 190Z" fill="#1B2A7A" fill-opacity="0.09"/><path d="M310 40C380 20 475 28 530 62C555 78 552 96 525 102C470 114 385 95 315 80C285 74 282 48 310 40Z" fill="#E31E24" fill-opacity="0.11"/></svg>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a><span>/</span><a href="services.html">Сервисы 1С:ИТС</a><span>/</span><span>1С:Распознавание первичных документов</span>
+        </nav>
+
+        <div class="hero__grid">
+          <div>
+            <span class="pill pill--azure">Официальный сервис 1С:ИТС</span>
+            <h1 class="hero__title">
+              Загружайте накладные и акты в 1С за секунды — без ручного ввода
+              <svg class="brush-underline" viewBox="0 0 210 16" fill="none" aria-hidden="true"><path d="M4 11C48 4 138 2 205 8C208 8.3 207 12.5 202 13C140 10 54 11 8 15C3 15.4 1 11.5 4 11Z" fill="#0095DA"/><path d="M125 6C155 4.5 186 5 206 7.5" stroke="#E31E24" stroke-width="3" stroke-linecap="round"/></svg>
+            </h1>
+            <p class="hero__subtitle">«1С:Распознавание первичных документов» автоматически переносит данные со сканов, PDF и фото с телефона прямо в вашу базу 1С и сверяет реквизиты контрагентов.</p>
+
+            <div class="hero__badges">
+              <span class="pill pill--green">Тест: 250 страниц бесплатно</span>
+              <span class="pill">Бухгалтерия, ERP, УТ, КА, УНФ</span>
+              <span class="pill">Запуск за 30 минут</span>
+            </div>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#ocr-cta">Попробовать 250 страниц бесплатно</a>
+              <a class="btn btn--secondary" href="#ocr-tariffs">Посмотреть тарифы</a>
+            </div>
+          </div>
+
+          <div class="role-panel" style="text-align: center;">
+            <div class="role-panel__label">Как документ попадает в 1С</div>
+            <svg viewBox="0 0 360 176" fill="none" style="width: 100%; height: auto; margin: 10px 0 12px;" role="img" aria-label="Схема работы OCR: скан документа, распознавание, готовый документ в 1С">
+              <path d="M25 145C110 165 245 162 340 130" stroke="#0095DA" stroke-width="10" stroke-linecap="round" opacity="0.18"/>
+              <path d="M60 32C155 14 255 20 325 46" stroke="#E31E24" stroke-width="6" stroke-linecap="round" opacity="0.16"/>
+              <rect x="12" y="30" width="86" height="110" rx="10" fill="#FFFFFF" stroke="#1B2A7A" stroke-width="2"/>
+              <rect x="26" y="48" width="44" height="6" rx="3" fill="#1B2A7A"/>
+              <rect x="26" y="64" width="58" height="5" rx="2.5" fill="#CBD5E1"/>
+              <rect x="26" y="76" width="58" height="5" rx="2.5" fill="#CBD5E1"/>
+              <rect x="26" y="88" width="38" height="5" rx="2.5" fill="#CBD5E1"/>
+              <rect x="26" y="108" width="46" height="14" rx="4" fill="#EAF6FD"/>
+              <path d="M106 85H136M136 85L129 78M136 85L129 92" stroke="#E31E24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="144" y="38" width="76" height="94" rx="14" fill="#1B2A7A"/>
+              <rect x="158" y="56" width="48" height="4" rx="2" fill="#0095DA"/>
+              <rect x="158" y="68" width="48" height="4" rx="2" fill="#FFFFFF"/>
+              <rect x="158" y="80" width="34" height="4" rx="2" fill="#0095DA"/>
+              <rect x="154" y="98" width="56" height="18" rx="9" fill="#0095DA"/>
+              <path d="M228 85H258M258 85L251 78M258 85L251 92" stroke="#0095DA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="266" y="30" width="84" height="110" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+              <circle cx="308" cy="70" r="18" fill="#059669"/>
+              <path d="M300 70L306 76L317 64" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="282" y="102" width="52" height="6" rx="3" fill="#059669"/>
+              <rect x="288" y="116" width="40" height="5" rx="2.5" fill="#6EE7B7"/>
+            </svg>
+            <div style="display: flex; justify-content: space-between; font-size: 12px; font-weight: 700;">
+              <span style="color: var(--color-navy);">1. Скан / Фото</span>
+              <span style="color: var(--color-azure);">2. OCR-сверка</span>
+              <span style="color: var(--color-green);">3. Готово в 1С</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__eyebrow"><svg class="brush-mark" viewBox="0 0 36 14" fill="none" aria-hidden="true"><path d="M2 10C10 4 24 2 34 5C35.5 5.5 34.5 10 31 10.5C22 9.5 11 11 4 13C1.5 13.5 0.5 11 2 10Z" fill="#0095DA"/><path d="M20 4.5C25 3.8 30 4.2 34 5.5" stroke="#E31E24" stroke-width="2.5" stroke-linecap="round"/></svg> Кому подходит сервис</div>
+          <h2 class="section__title">Снимает рутину сразу в трёх отделах</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--soft">
+            <span class="pill pill--azure" style="align-self: flex-start;">Бухгалтерия</span>
+            <h3 class="card__title">Бухгалтеру (малый и средний бизнес)</h3>
+            <p class="card__text"><strong>Боль:</strong> сотни УПД и счетов-фактур в конце квартала отнимают дни и ведут к опечаткам в НДС.</p>
+            <p class="card__price" style="font-size: 13px;">Результат: сервис сам создаёт поступления и подсвечивает только спорные поля.</p>
+          </article>
+          <article class="card card--soft">
+            <span class="pill" style="align-self: flex-start; color: var(--color-red);">Склад и закупки</span>
+            <h3 class="card__title">Кладовщику и менеджеру закупок</h3>
+            <p class="card__text"><strong>Боль:</strong> бумажные накладные теряются на складе и доходят до бухгалтерии с опозданием.</p>
+            <p class="card__price" style="font-size: 13px;">Результат: фото накладной с телефона сразу попадает в 1С в виде задачи.</p>
+          </article>
+          <article class="card card--soft">
+            <span class="pill" style="align-self: flex-start;">Управление</span>
+            <h3 class="card__title">Руководителю и главбуху</h3>
+            <p class="card__text"><strong>Боль:</strong> объём первички растёт, а нанимать отдельного оператора ввода документов дорого.</p>
+            <p class="card__price" style="font-size: 13px;">Результат: обработка ускоряется в 5–10 раз при цене от нескольких рублей за лист.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__eyebrow"><svg class="brush-mark" viewBox="0 0 36 14" fill="none" aria-hidden="true"><path d="M2 10C10 4 24 2 34 5C35.5 5.5 34.5 10 31 10.5C22 9.5 11 11 4 13C1.5 13.5 0.5 11 2 10Z" fill="#0095DA"/><path d="M20 4.5C25 3.8 30 4.2 34 5.5" stroke="#E31E24" stroke-width="2.5" stroke-linecap="round"/></svg> Преимущества без воды</div>
+          <h2 class="section__title">Что вы получите после подключения</h2>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <h3 class="card__title">Любые форматы и фото</h3>
+            <p class="card__text">Понимает сканы, PDF, Excel, архивы и фото с телефона (даже слегка помятые или под углом).</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Умная сверка номенклатуры</h3>
+            <p class="card__text">Сопоставляет товары поставщика с вашим справочником в 1С и запоминает соответствия.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Автопроверка сумм и ИНН</h3>
+            <p class="card__text">Сверяет арифметику, ставки НДС и реквизиты контрагентов ещё до проведения документа.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Архив сканов внутри 1С</h3>
+            <p class="card__text">Оригинал автоматически крепится к документу — при проверке ФНС не нужно искать бумажную папку.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ocr-tariffs">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__eyebrow"><svg class="brush-mark" viewBox="0 0 36 14" fill="none" aria-hidden="true"><path d="M2 10C10 4 24 2 34 5C35.5 5.5 34.5 10 31 10.5C22 9.5 11 11 4 13C1.5 13.5 0.5 11 2 10Z" fill="#0095DA"/><path d="M20 4.5C25 3.8 30 4.2 34 5.5" stroke="#E31E24" stroke-width="2.5" stroke-linecap="round"/></svg> Пакеты страниц</div>
+          <h2 class="section__title">Стоимость и условия подключения</h2>
+          <p class="section__lead">Неиспользованные страницы переносятся на следующий год при своевременном продлении.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="tariff-card">
+            <div class="tariff-card__head"><span class="tariff-card__name">Тестовый</span></div>
+            <div class="tariff-card__body">
+              <div class="tariff-card__price">0 ₽ / 250 страниц</div>
+              <div class="tariff-card__hint">Чтобы проверить качество на ваших реальных накладных.</div>
+              <ul class="tariff-card__list">
+                <li>Доступ на 12 месяцев</li>
+                <li>Все форматы: PDF, сканы, фото</li>
+                <li>Бесплатная удалённая настройка за 30 мин</li>
+              </ul>
+              <a class="btn btn--secondary btn--full" href="#ocr-cta">Активировать тест</a>
+            </div>
+          </article>
+
+          <article class="tariff-card tariff-card--popular">
+            <div class="tariff-card__head">
+              <span class="tariff-card__name">Оптимальный</span>
+              <span class="pill pill--red">Популярный</span>
+            </div>
+            <div class="tariff-card__body">
+              <div class="tariff-card__price">1 000 – 5 000 стр.</div>
+              <div class="tariff-card__hint">Для торговых, производственных компаний и медклиник.</div>
+              <ul class="tariff-card__list">
+                <li>Выгодная цена за 1 страницу</li>
+                <li>Работа нескольких юрлиц в одной базе</li>
+                <li>Перенос остатка при продлении</li>
+              </ul>
+              <a class="btn btn--primary btn--full" href="#ocr-cta">Выбрать тариф</a>
+            </div>
+          </article>
+
+          <article class="tariff-card">
+            <div class="tariff-card__head"><span class="tariff-card__name">Базовый</span></div>
+            <div class="tariff-card__body">
+              <div class="tariff-card__price">100 – 500 стр.</div>
+              <div class="tariff-card__hint">Для ИП и малого бизнеса до 40 документов в месяц.</div>
+              <ul class="tariff-card__list">
+                <li>Пакет действует 1 год</li>
+                <li>Мобильное приложение в комплекте</li>
+                <li>Поддержка линии консультаций</li>
+              </ul>
+              <a class="btn btn--secondary btn--full" href="#ocr-cta">Подобрать пакет</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="ocr-cta">
+      <div class="container">
+        <div class="cta-grid" style="align-items: start;">
+          <div>
+            <div class="section__head" style="margin-bottom: 18px;">
+              <div class="section__eyebrow"><svg class="brush-mark" viewBox="0 0 36 14" fill="none" aria-hidden="true"><path d="M2 10C10 4 24 2 34 5C35.5 5.5 34.5 10 31 10.5C22 9.5 11 11 4 13C1.5 13.5 0.5 11 2 10Z" fill="#0095DA"/><path d="M20 4.5C25 3.8 30 4.2 34 5.5" stroke="#E31E24" stroke-width="2.5" stroke-linecap="round"/></svg> Частые вопросы</div>
+              <h2 class="section__title">FAQ по сервису</h2>
+            </div>
+
+            <div class="faq-list">
+              <div class="faq-item is-open">
+                <button type="button" class="faq-item__btn" aria-expanded="true">
+                  <span>Что будет, если скан кривой или документ помятый?</span>
+                  <span class="faq-item__icon">+</span>
+                </button>
+                <div class="faq-item__body">Сервис автоматически выровняет изображение, а поля с низкой уверенностью подсветит жёлтым — бухгалтер быстро проверит только их, не перечитывая весь лист.</div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-item__btn" aria-expanded="false">
+                  <span>Нужен ли договор 1С:ИТС для подключения?</span>
+                  <span class="faq-item__icon">+</span>
+                </button>
+                <div class="faq-item__body">Сервис работает в официальных поддерживаемых программах 1С. Тестовый пакет на 250 страниц инженер «Интерсофт» подключит бесплатно.</div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-item__btn" aria-expanded="false">
+                  <span>Сгорят ли неиспользованные страницы через год?</span>
+                  <span class="faq-item__icon">+</span>
+                </button>
+                <div class="faq-item__body">Нет — при приобретении следующего пакета до окончания срока действия остаток страниц автоматически переносится.</div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-item__btn" aria-expanded="false">
+                  <span>Безопасно ли загружать документы в облако (152-ФЗ)?</span>
+                  <span class="faq-item__icon">+</span>
+                </button>
+                <div class="faq-item__body">Данные передаются по шифрованному каналу на серверы в РФ и обрабатываются автоматически без участия людей в полном соответствии с 152-ФЗ.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card form-card--bordered">
+            <h3 class="form-card__title">Проверьте сервис на своих документах — 250 страниц бесплатно</h3>
+            <p class="form-card__sub">Инженер «Интерсофт» свяжется в течение рабочего дня и настроит тестовый доступ удалённо за 30 минут.</p>
+            <form class="lead-form js-lead-form" data-form-source="Тест 250 страниц — 1С:Распознавание документов" novalidate>
+            
+            <!-- Невидимая ловушка для спам-ботов (honeypot) -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="hpWebsite">Ваш сайт (оставьте пустым)</label>
+              <input type="text" id="hpWebsite" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-field">
+              <label for="leadName">Ваше имя *</label>
+              <input class="form-input" id="leadName" type="text" name="name" placeholder="Иван Петров" required>
+              <span class="form-error" data-error-for="name"></span>
+            </div>
+            
+            <div class="form-field">
+              <label for="leadPhone">Телефон *</label>
+              <input class="form-input" id="leadPhone" type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+              <span class="form-error" data-error-for="phone"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="leadEmail">Email *</label>
+              <input class="form-input" id="leadEmail" type="email" name="email" placeholder="name@company.ru" required>
+              <span class="form-error" data-error-for="email"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-consent">
+                <input type="checkbox" name="consent" required>
+                <span>Я согласен на <a href="consent.html">обработку персональных данных</a> и ознакомлен с <a href="privacy.html">Политикой конфиденциальности</a>.</span>
+              </label>
+              <span class="form-error" data-error-for="consent"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Получить 250 страниц бесплатно</button>
+          </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================
+       ЕДИНЫЙ ПОДВАЛ САЙТА (идентичен на всех страницах)
+       ======================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="header-logo" href="index.html" style="margin-bottom: 12px;">
+            <img class="header-logo__img" src="img/logo-is.svg" alt="Интерсофт" width="40" height="27">
+            <span class="header-logo__text">
+              <span class="header-logo__name">ИНТЕРСОФТ</span>
+              <span class="header-logo__sub">ТОП-20 партнёров 1С в РФ</span>
+            </span>
+          </a>
+          <p class="card__text" style="font-size: 13px;">ООО НПВФ «Интерсофт» — автоматизация бизнеса, внедрение и сопровождение 1С, ERP, CRM и медицинских систем с 1991 года.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Разделы сайта</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="services.html">Услуги и сервисы 1С</a></li>
+            <li><a href="cases.html">Выполненные кейсы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Флагманские решения</h3>
+          <ul class="footer-list">
+            <li><a href="service-vrt.html">Автоматизация клиник ВРТ (ЭКО)</a></li>
+            <li><a href="service-ocr.html">1С:Распознавание документов</a></li>
+            <li><a href="services.html#erp">Внедрение 1С:ERP и КОРП</a></li>
+            <li><a href="services.html#its">Сопровождение 1С:ИТС</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Контакты</h3>
+          <ul class="footer-list">
+            <li><a href="tel:+78612980670"><strong>+7 (861) 298-06-70</strong></a></li>
+            <li><a href="mailto:info@inter-soft.ru">info@inter-soft.ru</a></li>
+            <li>350000, г. Краснодар, ул. Северная, 233, 8 этаж</li>
+            <li>Пн–Пт: 09:00–18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 1991–2026 ООО НПВФ «Интерсофт» (ИНН 2310013638). Все права защищены.</span>
+        <div class="footer-legal">
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="consent.html">Согласие на обработку ПД</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

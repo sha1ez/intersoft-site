@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Интерсофт — внедрение и сопровождение 1С в Краснодаре</title>
+  <meta name="description" content="Официальный партнёр 1С с 1995 года в Краснодаре. Внедрение 1С:ERP, автоматизация клиник ВРТ, сервисы ИТС и бухобслуживание. Бесплатный аудит.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ========================================================
+       ЕДИНАЯ ШАПКА САЙТА (логотип IS по центру как на inter-soft.ru)
+       ======================================================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="header-contacts">
+          <a class="header-phone-dot" href="tel:+78612980670" aria-label="Позвонить в Интерсофт">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <div class="header-contacts__info">
+            <a class="header-contacts__tel" href="tel:+78612980670">+7 (861) 298-06-70</a>
+            <a class="header-contacts__mail" href="mailto:info@inter-soft.ru">info@inter-soft.ru</a>
+          </div>
+        </div>
+
+        <a class="header-logo" href="index.html">
+          <img class="header-logo__img" src="img/logo-is.svg" alt="Логотип ООО НПВФ Интерсофт" width="44" height="30">
+          <span class="header-logo__text">
+            <span class="header-logo__name">ИНТЕРСОФТ</span>
+            <span class="header-logo__sub">официальный партнёр 1С с 1995 г.</span>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <a class="btn btn--primary btn--sm" href="contacts.html#lead-form">Консультация</a>
+          <button class="burger-btn" id="burgerBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню навигации">
+            <span>Меню</span>
+            <span class="burger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-nav-bar">
+      <div class="container">
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a class="main-nav__link is-active" href="index.html">Главная</a>
+          <a class="main-nav__link" href="about.html">О компании</a>
+          <a class="main-nav__link" href="services.html">Услуги</a>
+          <a class="main-nav__link" href="cases.html">Кейсы</a>
+          <a class="main-nav__link" href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобильное меню-бургер (< 640px) -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Мобильная навигация">
+    <nav class="mobile-menu__panel" aria-label="Мобильное меню">
+      <a class="mobile-menu__link is-active" href="index.html">Главная</a>
+        <a class="mobile-menu__link" href="about.html">О компании</a>
+        <a class="mobile-menu__link" href="services.html">Услуги</a>
+        <a class="mobile-menu__link" href="cases.html">Кейсы</a>
+        <a class="mobile-menu__link" href="contacts.html">Контакты</a>
+      <div class="mobile-menu__contacts">
+        <a class="header-contacts__tel" href="tel:+78612980670">+7 (861) 298-06-70</a>
+        <a class="header-contacts__mail" href="mailto:info@inter-soft.ru">info@inter-soft.ru</a>
+        <a class="btn btn--primary btn--full" href="contacts.html#lead-form">Получить консультацию</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Основной контент страницы -->
+  <main>
+    <section class="hero">
+      <svg class="hero__splash" viewBox="0 0 580 340" fill="none" aria-hidden="true"><path d="M40 90C140 30 310 10 470 55C530 72 565 110 550 145C535 180 460 190 360 195C240 202 120 220 55 185C10 160 5 115 40 90Z" fill="#0095DA" fill-opacity="0.11"/><path d="M95 190C195 145 360 135 510 175C555 188 575 220 545 250C510 285 385 300 250 285C140 273 50 250 65 215C72 200 82 196 95 190Z" fill="#1B2A7A" fill-opacity="0.09"/><path d="M310 40C380 20 475 28 530 62C555 78 552 96 525 102C470 114 385 95 315 80C285 74 282 48 310 40Z" fill="#E31E24" fill-opacity="0.11"/></svg>
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <span class="pill pill--azure">ТОП-20 партнёров 1С в РФ • 2 150+ компаний на сопровождении</span>
+            <h1 class="hero__title">Автоматизация бизнеса на 1С под ключ — от учёта до ERP и медицины</h1>
+            <p class="hero__subtitle">Развиваем ИТ-инфраструктуру предприятий с 1991 года. Объединяем внедрение 1С, сопровождение ИТС, отраслевые решения для клиник и производств в одном окне.</p>
+
+            <div class="role-switcher" role="group" aria-label="Выберите вашу роль">
+              <button type="button" class="role-btn is-active" data-role-btn="director" aria-pressed="true">Я руководитель / ИТ</button>
+              <button type="button" class="role-btn" data-role-btn="accountant" aria-pressed="false">Главный бухгалтер</button>
+              <button type="button" class="role-btn" data-role-btn="clinic" aria-pressed="false">Клиника / Медицина</button>
+            </div>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#audit-form">Бесплатный экспресс-аудит</a>
+              <a class="btn btn--secondary" href="services.html">Подобрать решение</a>
+            </div>
+          </div>
+
+          <aside class="role-panel" aria-live="polite">
+            <div class="role-panel__label">Рекомендуемый сценарий под вашу задачу</div>
+            <h2 class="role-panel__title" id="roleTitle">1С:ERP и управленческий учёт для руководителей и ИТ-директоров</h2>
+            <p class="role-panel__text" id="roleText">Объединяем разрозненные базы бухгалтерии, склада и производства в единую систему. Начинаем с бесплатного предпроектного обследования со сроками и сметой.</p>
+            <div class="role-panel__case">
+              <strong id="roleCaseName">Кейс: ГК «Атисс» (5 производственных предприятий)</strong>
+              <span id="roleCaseResult">−20% сроков заказов, −5% себестоимости, +15% выпуска продукции.</span>
+            </div>
+            <a class="card__link" id="roleCtaLink" href="services.html#erp">Подобрать внедрение 1С →</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 3: Решения под задачи бизнеса (Единое окно) -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__eyebrow"><svg class="brush-mark" viewBox="0 0 36 14" fill="none" aria-hidden="true"><path d="M2 10C10 4 24 2 34 5C35.5 5.5 34.5 10 31 10.5C22 9.5 11 11 4 13C1.5 13.5 0.5 11 2 10Z" fill="#0095DA"/><path d="M20 4.5C25 3.8 30 4.2 34 5.5" stroke="#E31E24" stroke-width="2.5" stroke-linecap="round"/></svg> Единое окно сервисов</div>
+          <h2 class="section__title">Решения под задачи вашего бизнеса</h2>
+          <p class="section__lead">Вместо переходов по разрозненным сайтам — четыре ключевых направления в одном каталоге с понятными условиями старта.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card--soft">
+            <span class="pill pill--azure" style="align-self: flex-start;">Крупный и средний бизнес</span>
+            <h3 class="card__title">Внедрение 1С:ERP, КА и ЗУП КОРП</h3>
+            <p class="card__text">Объединение производства, склада, кадров и финансов в единую базу. Предпроектное обследование с точной сметой до старта работ.</p>
+            <div class="card__price">От 150 000 ₽ • поэтапный запуск</div>
+            <a class="card__link" href="services.html#erp">Подробнее о внедрении →</a>
+          </article>
+
+          <article class="card card--soft">
+            <span class="pill pill--azure" style="align-self: flex-start;">Флагманская разработка</span>
+            <h3 class="card__title">Автоматизация клиник и центров ВРТ (ЭКО)</h3>
+            <p class="card__text">Собственная система на базе «1С:Медицина. Больница»: электронные карты, эмбриология, «Криожурнал» до соломины и интеграция с ЛИС Helix.</p>
+            <div class="card__price">Внедрено в «Эмбрио», «Малыш», «Три-З»</div>
+            <a class="card__link" href="service-vrt.html">Открыть страницу ВРТ →</a>
+          </article>
+
+          <article class="card card--soft">
+            <span class="pill pill--green" style="align-self: flex-start;">Тест 250 страниц бесплатно</span>
+            <h3 class="card__title">Сервисы 1С:ИТС и Распознавание первички</h3>
+            <p class="card__text">Обновления, сдача отчётности, ЭДО и автоматический перенос накладных и актов со сканов и фото прямо в 1С без ручного ввода.</p>
+            <div class="card__price">Сопровождение от 4 900 ₽/мес</div>
+            <a class="card__link" href="service-ocr.html">Попробовать распознавание →</a>
+          </article>
+
+          <article class="card card--soft">
+            <span class="pill" style="align-self: flex-start;">Малый бизнес и ИП</span>
+            <h3 class="card__title">1С:БухОбслуживание и лицензии 1С</h3>
+            <p class="card__text">Профессиональное ведение бухгалтерии и налоговой отчётности с финансовой гарантией, а также подбор коробочных и облачных версий 1С.</p>
+            <div class="card__price">Бухучёт от 1 200 ₽/мес • отчётность от 580 ₽</div>
+            <a class="card__link" href="services.html#tariffs">Сравнить тарифы →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 4: Выполненные проекты: Задача и Результат (проверенные цифры!) -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__eyebrow"><svg class="brush-mark" viewBox="0 0 36 14" fill="none" aria-hidden="true"><path d="M2 10C10 4 24 2 34 5C35.5 5.5 34.5 10 31 10.5C22 9.5 11 11 4 13C1.5 13.5 0.5 11 2 10Z" fill="#0095DA"/><path d="M20 4.5C25 3.8 30 4.2 34 5.5" stroke="#E31E24" stroke-width="2.5" stroke-linecap="round"/></svg> Доказано цифрами</div>
+          <h2 class="section__title">Выполненные проекты: задача и измеримый результат</h2>
+          <p class="section__lead">Показываем реальный бизнес-эффект прямо в карточке вместо сухих пресс-релизов.</p>
+        </div>
+
+        <div class="filter-bar" data-case-filter="homeCases">
+          <button type="button" class="filter-btn is-active" data-filter="all">Все отрасли</button>
+          <button type="button" class="filter-btn" data-filter="medicine">Медицина</button>
+          <button type="button" class="filter-btn" data-filter="production">Производство</button>
+          <button type="button" class="filter-btn" data-filter="energy">Энергетика</button>
+        </div>
+
+        <div class="grid-3" id="homeCases">
+          <article class="card" data-industry="medicine">
+            <span class="pill pill--azure" style="align-self: flex-start;">Медицина • 60 АРМ</span>
+            <h3 class="card__title">Клиника репродукции «Эмбрио»</h3>
+            <div class="case-card__metric">−60%</div>
+            <div class="case-card__metric-sub">ошибок в работе регистратуры и колл-центра</div>
+            <p class="card__text">Внедрение «1С:Медицина. Больница», «Криожурнала», отчётности РАРЧ и интеграция с ЛИС Helix. Медотчётность ускорилась на 70%.</p>
+            <a class="card__link" href="cases.html">Смотреть кейс →</a>
+          </article>
+
+          <article class="card" data-industry="production">
+            <span class="pill pill--azure" style="align-self: flex-start;">Производство • 105 АРМ</span>
+            <h3 class="card__title">Группа компаний «Атисс»</h3>
+            <div class="case-card__metric">−20%</div>
+            <div class="case-card__metric-sub">сроков исполнения производственных заказов</div>
+            <p class="card__text">Консолидация учёта 5 предприятий на «1С:ERP Управление холдингом». Снижение себестоимости на 5% и рост выпуска на 15%.</p>
+            <a class="card__link" href="cases.html">Смотреть кейс →</a>
+          </article>
+
+          <article class="card" data-industry="energy">
+            <span class="pill pill--azure" style="align-self: flex-start;">Энергетика • 500 АРМ</span>
+            <h3 class="card__title">ПАО «Россети Кубань»</h3>
+            <div class="case-card__metric">+67%</div>
+            <div class="case-card__metric-sub">к скорости регламентированной отчётности</div>
+            <p class="card__text">Внедрение «1С:ЗУП КОРП» для крупной сетевой компании. Управленческая отчётность ускорилась в 2 раза, трудозатраты снизились на 21%.</p>
+            <a class="card__link" href="cases.html">Смотреть кейс →</a>
+          </article>
+        </div>
+
+        <div style="margin-top: 28px;">
+          <a class="btn btn--secondary" href="cases.html">Открыть все кейсы по отраслям →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 5: УТП — Приоритетная линия поддержки -->
+    <section class="section">
+      <div class="container">
+        <div class="utp-box">
+          <div>
+            <div class="section__eyebrow"><svg class="brush-mark" viewBox="0 0 36 14" fill="none" aria-hidden="true"><path d="M2 10C10 4 24 2 34 5C35.5 5.5 34.5 10 31 10.5C22 9.5 11 11 4 13C1.5 13.5 0.5 11 2 10Z" fill="#0095DA"/><path d="M20 4.5C25 3.8 30 4.2 34 5.5" stroke="#E31E24" stroke-width="2.5" stroke-linecap="round"/></svg> Главное отличие «Интерсофт»</div>
+            <h2 class="section__title">Приоритетная линия поддержки прямо внутри вашей 1С</h2>
+            <p class="section__lead" style="margin-bottom: 18px;">Не нужно искать телефоны и ждать на линии: кнопка связи со специалистом встроена в интерфейс 1С. Консультант сразу видит версию вашей конфигурации и подключается к решению.</p>
+            <a class="btn btn--primary" href="services.html#its">Узнать условия сопровождения</a>
+          </div>
+          <div class="utp-stat">
+            <div class="utp-stat__big">94,9%</div>
+            <div class="utp-stat__desc"><strong>довольных пользователей</strong> по результатам более 77 285 закрытых обращений</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 6: Подтверждённая экспертиза и статусы 1С -->
+    <section class="section section--soft section--compact">
+      <div class="container">
+        <div class="section__head" style="margin-bottom: 24px;">
+          <h2 class="section__title">Подтверждённая экспертиза и статусы</h2>
+        </div>
+        <div class="grid-4">
+          <div class="card">
+            <h3 class="card__title">1С:Центр ERP</h3>
+            <p class="card__text">Подтверждённая команда внедрения всех подсистем ERP и система менеджмента качества.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Центр медицины 1С</h3>
+            <p class="card__text">Отраслевая экспертиза в автоматизации клиник, сетей и центров репродукции (ВРТ).</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">ИТ-аккредитация</h3>
+            <p class="card__text">Официальная государственная аккредитация ИТ-компании Минцифры РФ.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">ГОСТ Р ИСО 9001</h3>
+            <p class="card__text">Сертифицированные процессы управления проектами и сопровождения клиентов с 1995 года.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 7: Финальная лид-форма (CTA по Модулю 4) -->
+    <section class="section section--dark" id="audit-form">
+      <div class="container">
+        <div class="cta-grid">
+          <div>
+            <span class="pill pill--dark" style="margin-bottom: 14px;">Без навязывания и скрытых платежей</span>
+            <h2 class="section__title">Проведём бесплатный экспресс-аудит вашей 1С</h2>
+            <p class="section__lead" style="margin-bottom: 18px;">За 1 рабочий день оценим текущее состояние базы, найдём узкие места в учёте и подготовим прозрачный расчёт сроков и стоимости внедрения или сопровождения.</p>
+            <ul class="tariff-card__list" style="color: #E2E8F0;">
+              <li>Ответим в течение рабочего дня (Пн–Пт 09:00–18:00)</li>
+              <li>Без неудобной CAPTCHA — защита от спама работает незаметно</li>
+              <li>Персональный инженер под вашу отрасль</li>
+            </ul>
+          </div>
+
+          <div class="form-card">
+            <h3 class="form-card__title">Заказать экспресс-аудит</h3>
+            <p class="form-card__sub">Оставьте контакты — специалист «Интерсофт» свяжется с вами и уточнит задачу.</p>
+            <form class="lead-form js-lead-form" data-form-source="Экспресс-аудит 1С (Главная)" novalidate>
+            <input type="hidden" id="leadRoleInput" name="role" value="Руководитель / ИТ">
+            <!-- Невидимая ловушка для спам-ботов (honeypot) -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="hpWebsite">Ваш сайт (оставьте пустым)</label>
+              <input type="text" id="hpWebsite" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-field">
+              <label for="leadName">Ваше имя *</label>
+              <input class="form-input" id="leadName" type="text" name="name" placeholder="Иван Петров" required>
+              <span class="form-error" data-error-for="name"></span>
+            </div>
+            
+            <div class="form-field">
+              <label for="leadPhone">Телефон *</label>
+              <input class="form-input" id="leadPhone" type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+              <span class="form-error" data-error-for="phone"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="leadEmail">Email *</label>
+              <input class="form-input" id="leadEmail" type="email" name="email" placeholder="name@company.ru" required>
+              <span class="form-error" data-error-for="email"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-consent">
+                <input type="checkbox" name="consent" required>
+                <span>Я согласен на <a href="consent.html">обработку персональных данных</a> и ознакомлен с <a href="privacy.html">Политикой конфиденциальности</a>.</span>
+              </label>
+              <span class="form-error" data-error-for="consent"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Получить расчёт и аудит</button>
+          </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================
+       ЕДИНЫЙ ПОДВАЛ САЙТА (идентичен на всех страницах)
+       ======================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="header-logo" href="index.html" style="margin-bottom: 12px;">
+            <img class="header-logo__img" src="img/logo-is.svg" alt="Интерсофт" width="40" height="27">
+            <span class="header-logo__text">
+              <span class="header-logo__name">ИНТЕРСОФТ</span>
+              <span class="header-logo__sub">ТОП-20 партнёров 1С в РФ</span>
+            </span>
+          </a>
+          <p class="card__text" style="font-size: 13px;">ООО НПВФ «Интерсофт» — автоматизация бизнеса, внедрение и сопровождение 1С, ERP, CRM и медицинских систем с 1991 года.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Разделы сайта</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="services.html">Услуги и сервисы 1С</a></li>
+            <li><a href="cases.html">Выполненные кейсы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Флагманские решения</h3>
+          <ul class="footer-list">
+            <li><a href="service-vrt.html">Автоматизация клиник ВРТ (ЭКО)</a></li>
+            <li><a href="service-ocr.html">1С:Распознавание документов</a></li>
+            <li><a href="services.html#erp">Внедрение 1С:ERP и КОРП</a></li>
+            <li><a href="services.html#its">Сопровождение 1С:ИТС</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Контакты</h3>
+          <ul class="footer-list">
+            <li><a href="tel:+78612980670"><strong>+7 (861) 298-06-70</strong></a></li>
+            <li><a href="mailto:info@inter-soft.ru">info@inter-soft.ru</a></li>
+            <li>350000, г. Краснодар, ул. Северная, 233, 8 этаж</li>
+            <li>Пн–Пт: 09:00–18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 1991–2026 ООО НПВФ «Интерсофт» (ИНН 2310013638). Все права защищены.</span>
+        <div class="footer-legal">
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="consent.html">Согласие на обработку ПД</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
